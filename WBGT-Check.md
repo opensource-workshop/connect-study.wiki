@@ -15,6 +15,6 @@ https://www.wbgt.env.go.jp/data_service.php
 <img width="622" alt="image" src="https://github.com/opensource-workshop/connect-study/assets/3079435/a7efd3bc-7587-4965-a73f-382d25a880b2">
 
 ### 過去の蓄積したデータの閲覧
-<img width="1594" height="1160" alt="年の選択" src="https://github.com/user-attachments/assets/654eeb10-830f-4ddb-8b3c-b85ba7397212" />
-<img width="2368" height="1614" alt="過去のデータを見る" src="https://github.com/user-attachments/assets/c2399cc8-82a2-4aff-ae27-b8251f03e501" />
+<img width="623" height="1160" alt="年の選択" src="https://github.com/user-attachments/assets/654eeb10-830f-4ddb-8b3c-b85ba7397212" />
+<img width="623" height="1614" alt="過去のデータを見る" src="https://github.com/user-attachments/assets/c2399cc8-82a2-4aff-ae27-b8251f03e501" />
 
